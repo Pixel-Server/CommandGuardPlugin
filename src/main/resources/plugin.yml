@@ -1,0 +1,12 @@
+name: CommandControl
+version: '1.0'
+main: de.cmdcontrol.CommandControl
+api-version: '1.21.11'
+commands:
+  cmd:
+    description: Befehle erlauben oder verbieten
+    usage: "/cmd <allow|deny|reset> <Spieler|everyone> <Befehl> | /cmd list"
+    permission: commandcontrol.admin
+permissions:
+  commandcontrol.admin:
+    default: op
